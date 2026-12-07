@@ -121,61 +121,12 @@ h1 {
   max-width: 450px;
 }
 
-.phone {
-  width: 155px;
-  height: 300px;
-  margin: 25px auto 35px;
-  border: 3px solid #777;
-  border-radius: 30px;
-  padding: 7px;
-  background: linear-gradient(130deg,#555,#111,#777,#151515);
-  box-shadow:
-    0 25px 70px rgba(0,0,0,.9),
-    0 0 55px rgba(255,255,255,.13),
-    inset 0 0 8px #aaa;
-  transform: perspective(800px) rotateY(-13deg) rotateX(5deg);
-  transition: .6s;
-  position: relative;
-}
 
 .phone:hover {
   transform: perspective(800px) rotateY(0deg) rotateX(0deg) translateY(-10px);
 }
 
-.phone-screen {
-  width: 100%;
-  height: 100%;
-  border-radius: 23px;
-  background:
-    radial-gradient(circle at 30% 30%, #777, transparent 25%),
-    radial-gradient(circle at 70% 75%, #333, transparent 35%),
-    linear-gradient(145deg,#080808,#555,#111);
-  position: relative;
-  overflow: hidden;
-}
 
-.phone-screen::before {
-  content: "";
-  position: absolute;
-  width: 65px;
-  height: 13px;
-  border-radius: 20px;
-  background: #050505;
-  top: 9px;
-  left: 50%;
-  transform: translateX(-50%);
-}
-
-.phone-screen::after {
-  content: "W";
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%,-50%);
-  font-size: 95px;
-  font-weight: bold;
-  color: rgba(255,255,255,.14);
-}
 
 .button {
   display: inline-block;
@@ -253,6 +204,28 @@ footer {
     min-height: 650px;
   }
 }
+ .iphone-title {
+  font-size: clamp(75px, 15vw, 190px);
+  font-weight: 900;
+  letter-spacing: -8px;
+  color: #777;
+  background: linear-gradient(180deg, #fff, #777 45%, #222);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 15px 25px rgba(255,255,255,.12);
+  position: absolute;
+  z-index: 1;
+  white-space: nowrap;
+}
+
+.iphone-hero {
+  width: 230px;
+  max-width: 65vw;
+  position: relative;
+  z-index: 2;
+  margin: 35px auto;
+  filter: drop-shadow(0 30px 35px rgba(0,0,0,.8));
+}
 </style>
 </head>
 
@@ -282,10 +255,12 @@ footer {
       Discover a world of premium smartphones.
       Exceptional style. Smarter choices.
     </p>
+<div class="iphone-title">iPhone</div>
 
-    <div class="phone">
-      <div class="phone-screen"></div>
-    </div>
+<div class="iphone-hero">
+ <img src="iphone-18-pro-max.png" alt="Silver iPhone 18 Pro Max concept">
+</div>
+    
 
     <a href="#collection" class="button">EXPLORE COLLECTION</a>
   </div>
