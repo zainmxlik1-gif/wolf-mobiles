@@ -8,8 +8,12 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{background:#080808;color:#eee;font-family:Arial,sans-serif}
-header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #292929}
-.logo{font-size:22px;font-weight:800;letter-spacing:2px}
+header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #292929}.logo img{
+width:55px;
+height:55px;
+object-fit:contain;
+display:block;
+}
 .logo span{color:#999}
 nav a{color:#bbb;text-decoration:none;margin-left:22px;font-size:14px}
 .hero{min-height:480px;padding:100px 8%;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(ellipse at 75% 40%,#292929 0%,#111 35%,#080808 70%)}
@@ -47,7 +51,9 @@ footer{border-top:1px solid #292929;text-align:center;padding:25px;color:#777;fo
 <body>
 
 <header>
-<div class="logo">🐺 WOLF <span>MOBILES</span></div>
+<div class="logo">
+<img src="/wolf-mobiles/wolf-logo.png" alt="WOLF MOBILES">
+</div>
 <nav>
 <a href="#home">Home</a>
 <a href="#collection">Collection</a>
