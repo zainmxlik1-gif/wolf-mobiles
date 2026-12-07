@@ -4,110 +4,315 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>WOLF MOBILES | Lahore</title>
+<title>WOLF MOBILES | Premium Smartphones</title>
+<link rel="icon" type="image/png" href="/wolf-mobiles/wolf-logo.png">
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{background:#080808;color:#eee;font-family:Arial,sans-serif}
-header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #292929}.logo img{
-width:55px;
-height:55px;
-object-fit:contain;
-display:block;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-.logo span{color:#999}
-nav a{color:#bbb;text-decoration:none;margin-left:22px;font-size:14px}
-.hero{min-height:480px;padding:100px 8%;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(ellipse at 75% 40%,#292929 0%,#111 35%,#080808 70%)}
- .hero-logo{
-width:140px;
-height:auto;
-object-fit:contain;
-margin-bottom:25px;
+
+html {
+  scroll-behavior: smooth;
 }
-.tag{color:#aaa;letter-spacing:4px;font-size:12px}
-h1{font-size:clamp(48px,9vw,90px);letter-spacing:4px;margin:20px 0}
-h1 span{color:#888}
-.hero p{color:#aaa;line-height:1.8;max-width:480px}
-.btn{display:inline-block;margin-top:28px;padding:14px 24px;background:#ddd;color:#111;text-decoration:none;font-weight:bold;border-radius:3px;width:max-content}
-section{padding:75px 8%}
-.section-title{text-align:center;font-size:30px;letter-spacing:3px}
-.sub{text-align:center;color:#888;margin:12px 0 35px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
-.card{background:#141414;border:1px solid #303030;padding:30px 20px;text-align:center;border-radius:6px}
-.phone{font-size:44px;margin-bottom:20px}
-.card h3{letter-spacing:2px;margin-bottom:10px}
-.card p{color:#999;font-size:14px;line-height:1.6}
-.about{background:#111;text-align:center}
-.about p{color:#aaa;max-width:650px;margin:20px auto;line-height:1.9}
-.contact{text-align:center}
-footer{border-top:1px solid #292929;text-align:center;padding:25px;color:#777;font-size:13px}
-@media(max-width:600px){
- header{padding:18px 5%;flex-direction:column;gap:15px}
- nav a{margin:0 8px;font-size:12px}
- .hero{padding:80px 6%}
- section{padding:60px 6%}
+
+body {
+  background: #080808;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+header {
+  height: 85px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #242424;
+  background: rgba(8,8,8,.9);
+  position: relative;
+  z-index: 10;
+}
+
+.logo img {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+}
+
+nav {
+  display: flex;
+  gap: 32px;
+}
+
+nav a {
+  color: #aaa;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 1px;
+  transition: .3s;
+}
+
+nav a:hover {
+  color: white;
+}
+
+.hero {
+  min-height: 680px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 55%, #303030 0%, #111 35%, #080808 72%);
+}
+
+.hero::before {
+  content: "WOLF";
+  position: absolute;
+  top: 15%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: clamp(100px, 22vw, 290px);
+  font-weight: 900;
+  letter-spacing: 12px;
+  color: rgba(255,255,255,.045);
+  white-space: nowrap;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 70px 20px;
+  animation: appear 1.2s ease;
+}
+
+.hero-logo {
+  width: 105px;
+  height: 105px;
+  object-fit: contain;
+  margin-bottom: 20px;
+  filter: drop-shadow(0 0 25px rgba(255,255,255,.2));
+}
+
+.tagline {
+  color: #aaa;
+  font-size: 11px;
+  letter-spacing: 5px;
+  margin-bottom: 18px;
+}
+
+h1 {
+  font-size: clamp(36px, 7vw, 76px);
+  letter-spacing: 5px;
+  font-weight: 700;
+}
+
+.hero-content p {
+  color: #aaa;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 18px auto 30px;
+  max-width: 450px;
+}
+
+.phone {
+  width: 155px;
+  height: 300px;
+  margin: 25px auto 35px;
+  border: 3px solid #777;
+  border-radius: 30px;
+  padding: 7px;
+  background: linear-gradient(130deg,#555,#111,#777,#151515);
+  box-shadow:
+    0 25px 70px rgba(0,0,0,.9),
+    0 0 55px rgba(255,255,255,.13),
+    inset 0 0 8px #aaa;
+  transform: perspective(800px) rotateY(-13deg) rotateX(5deg);
+  transition: .6s;
+  position: relative;
+}
+
+.phone:hover {
+  transform: perspective(800px) rotateY(0deg) rotateX(0deg) translateY(-10px);
+}
+
+.phone-screen {
+  width: 100%;
+  height: 100%;
+  border-radius: 23px;
+  background:
+    radial-gradient(circle at 30% 30%, #777, transparent 25%),
+    radial-gradient(circle at 70% 75%, #333, transparent 35%),
+    linear-gradient(145deg,#080808,#555,#111);
+  position: relative;
+  overflow: hidden;
+}
+
+.phone-screen::before {
+  content: "";
+  position: absolute;
+  width: 65px;
+  height: 13px;
+  border-radius: 20px;
+  background: #050505;
+  top: 9px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.phone-screen::after {
+  content: "W";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  font-size: 95px;
+  font-weight: bold;
+  color: rgba(255,255,255,.14);
+}
+
+.button {
+  display: inline-block;
+  padding: 15px 32px;
+  border: 1px solid #aaa;
+  color: white;
+  text-decoration: none;
+  font-size: 11px;
+  letter-spacing: 2px;
+  transition: .3s;
+}
+
+.button:hover {
+  background: white;
+  color: black;
+}
+
+.section {
+  padding: 100px 8%;
+  text-align: center;
+}
+
+.section small {
+  color: #888;
+  letter-spacing: 4px;
+}
+
+.section h2 {
+  font-size: clamp(28px,5vw,45px);
+  margin: 18px 0;
+  letter-spacing: 2px;
+}
+
+.section p {
+  color: #999;
+  max-width: 550px;
+  margin: auto;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.divider {
+  width: 55px;
+  height: 1px;
+  background: #aaa;
+  margin: 25px auto;
+}
+
+footer {
+  border-top: 1px solid #222;
+  padding: 35px 20px;
+  text-align: center;
+  color: #777;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(25px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media(max-width:600px) {
+  header {
+    padding: 0 5%;
+    height: 72px;
+  }
+  nav {
+    gap: 13px;
+  }
+  nav a {
+    font-size: 10px;
+  }
+  .hero {
+    min-height: 650px;
+  }
 }
 </style>
- </style>
-<link rel="icon" type="image/png" href="/wolf-mobiles/wolf-logo.png">
 </head>
-</head>
+
 <body>
 
 <header>
-<div class="logo">
-<img src="/wolf-mobiles/wolf-logo.png" alt="WOLF MOBILES">
-</div>
-<nav>
-<a href="#home">Home</a>
-<a href="#collection">Collection</a>
-<a href="#about">About</a>
-<a href="#contact">Contact</a>
-</nav>
+  <div class="logo">
+    <img src="/wolf-mobiles/wolf-logo.png" alt="WOLF MOBILES">
+  </div>
+
+  <nav>
+    <a href="#home">HOME</a>
+    <a href="#collection">COLLECTION</a>
+    <a href="#about">ABOUT</a>
+  </nav>
 </header>
 
-<div class="hero" id="home">
- <img src="/wolf-mobiles/wolf-logo.png" alt="WOLF MOBILES Logo" class="hero-logo">
-<div class="tag">WELCOME TO WOLF MOBILES</div>
-<h1>SMARTER<br><span>PHONE</span> CHOICES.</h1>
-<p>Discover your next phone with WOLF MOBILES. Quality, transparency and a better buying experience.</p>
-<a class="btn" href="#collection">EXPLORE COLLECTION</a>
-</div>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <img class="hero-logo" src="/wolf-mobiles/wolf-logo.png" alt="Wolf Logo">
 
-<section id="collection">
-<h2 class="section-title">OUR COLLECTION</h2>
-<p class="sub">Find the phone that fits your needs.</p>
-<div class="cards">
-<div class="card">
-<div class="phone">📱</div>
-<h3>IPHONES</h3>
-<p>Explore our upcoming iPhone collection.</p>
-</div>
-<div class="card">
-<div class="phone">📲</div>
-<h3>USED PHONES</h3>
-<p>Quality-checked used phones. Listings coming soon.</p>
-</div>
-<div class="card">
-<div class="phone">🔄</div>
-<h3>BUY & SELL</h3>
-<p>Want to sell or exchange your phone? Contact us.</p>
-</div>
-</div>
+    <div class="tagline">THE ART OF SMARTPHONE</div>
+
+    <h1>WOLF MOBILES</h1>
+
+    <p>
+      Discover a world of premium smartphones.
+      Exceptional style. Smarter choices.
+    </p>
+
+    <div class="phone">
+      <div class="phone-screen"></div>
+    </div>
+
+    <a href="#collection" class="button">EXPLORE COLLECTION</a>
+  </div>
 </section>
 
-<section class="about" id="about">
-<h2 class="section-title">ABOUT WOLF</h2>
-<p>WOLF MOBILES is a Lahore-based mobile phone business in the making. Our goal is to make buying and selling phones simple, transparent and reliable.</p>
+<section class="section" id="collection">
+  <small>THE COLLECTION</small>
+  <h2>COMING SOON.</h2>
+  <div class="divider"></div>
+  <p>
+    A carefully curated collection of smartphones
+    is on its way. Stay connected with WOLF MOBILES.
+  </p>
 </section>
 
-<section class="contact" id="contact">
-<h2 class="section-title">LET'S CONNECT</h2>
-<p class="sub">Have a question? Find us on Instagram.</p>
-<a class="btn" href="https://www.instagram.com/wolf.mobiles/" target="_blank">FOLLOW @WOLF.MOBILES</a>
+<section class="section" id="about">
+  <small>OUR IDENTITY</small>
+  <h2>BUILT AROUND EXCELLENCE.</h2>
+  <div class="divider"></div>
+  <p>
+    WOLF MOBILES is built on a passion for technology,
+    premium design and smarter smartphone choices.
+  </p>
 </section>
 
 <footer>
-© 2026 WOLF MOBILES · LAHORE, PAKISTAN
+  © 2026 WOLF MOBILES. ALL RIGHTS RESERVED.
 </footer>
 
 </body>
